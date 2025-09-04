@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <header>
+
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <h1>My Portfolio</h1>
+
+    <p>Hi! I Am N.S.Madhubalaa</p>
+
+  </header>
+
+  <nav id="navbar">
+
+    <a href="#introduction ">Introduction</a>
+
+    <a href="#about">About Me</a>
+
+    <a href="#skills">Skills</a>
+
+    <a href="#experience">Experience</a>
+
+    <a href="#contact">Contact</a>
+
+  </nav>
+
+  <!-- Theme circles -->
+
+  <div class="themes">
+
+    <div class="theme-circle theme-light" onclick="setTheme('')"></div>
+
+    <div class="theme-circle theme-dark" onclick="setTheme('dark-theme')"></div>
+
+    <div class="theme-circle theme-colorful" onclick="setTheme('colorful-theme')"></div>
+
+  </div>
+
+  <section id="introduction ">
+
+    <h2>Introduction </h2>
+
+    <img src="https://via.placeholder.com/150" alt="Profile Photo" class="profile-pic">
+
+    <p>Hello! I am <strong>Madhubalaa</strong>, a passionate Computer Science student aspiring to become a software developer.</p>
+
+  </section>
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>I am currently pursuing B.Sc. Computer Science at Bharathiar University. I enjoy learning new technologies and building useful projects.</p>
+
+  </section>
+
+  <section id="skills">
+
+    <h2>Skills</h2>
+
+    <h3>Technical Skills</h3>
+
+    <p>HTML (Basics), CSS (Basics), JavaScript (Basics)</p>
+
+    <h3>Soft Skills</h3>
+
+    <p>Debugging (small codings), Communication, Teamwork, Time Management, Canvas Editor</p>
+
+  </section>
+
+  <section id="experience">
+
+    <h2>Experience</h2>
+
+    <p>Worked on academic projects such as:</p>
+
+    <ul style="list-style:none; padding:0;">
+
+      <li>✔ Portfolio Website</li>
+
+      <li>✔ Certificates</li>
+
+      <li>✔ <a href="https://codepen.io/N-S-MADHU-BALAA/pen/gbaZMNw" target="_blank">🌌 Space Theme Project</a></li>
+
+    </ul>
+
+  </section>
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form class="contact-form">
+
+      <label for="name">Name:</label><br>
+
+      <input type="text" id="name" name="name" placeholder="Enter your name" required><br>
+
+      <label for="email">Email:</label><br>
+
+      <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+
+      <label for="phone">Phone:</label><br>
+
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"><br>
+
+      <button type="submit">Submit</button>
+
+    </form>
+
+  </section>
+
+  <footer>
+
+    <p>© 2025 My Portfolio</p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

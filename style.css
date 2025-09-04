@@ -1,0 +1,297 @@
+/* Profile photo */
+
+.profile-pic {
+
+  width: 150px;
+
+  height: 150px;
+
+  border-radius: 50%;
+
+  margin: 15px auto;
+
+  display: block;
+
+  border: 3px solid white;
+
+}
+
+/* Theme colors */
+
+:root {
+
+  --bg-color: #ffffff;
+
+  --text-color: #000000;
+
+  --highlight-color: #007BFF;
+
+  --font-family: 'Poppins', sans-serif;
+
+}
+
+body {
+
+  background: var(--bg-color);
+
+  color: var(--text-color);
+
+  font-family: var(--font-family);
+
+  margin: 0;
+
+  padding: 0;
+
+  transition: background 0.3s, color 0.3s;
+
+  scroll-behavior: smooth;
+
+}
+
+header {
+
+  padding: 20px;
+
+  text-align: center;
+
+  background: var(--highlight-color);
+
+  color: white;
+
+  position: relative;
+
+}
+
+/* Hamburger button */
+
+.menu-toggle {
+
+  position: absolute;
+
+  top: 15px;
+
+  left: 15px;
+
+  background: none;
+
+  border: none;
+
+  font-size: 1.8rem;
+
+  color: white;
+
+  cursor: pointer;
+
+  display: none;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+
+  margin: 15px 0;
+
+}
+
+nav a {
+
+  padding: 10px 15px;
+
+  border-radius: 8px;
+
+  background: var(--highlight-color);
+
+  color: white;
+
+  text-decoration: none;
+
+  transition: transform 0.2s;
+
+}
+
+nav a:hover {
+
+  transform: scale(1.05);
+
+}
+
+/* Sections with double borders */
+
+section {
+
+  padding: 40px 20px;
+
+  text-align: center;
+
+  max-width: 900px;
+
+  margin: 20px auto;
+
+  border: 4px double var(--highlight-color);
+
+  border-radius: 12px;
+
+  background: var(--bg-color);
+
+}
+
+footer {
+
+  padding: 15px;
+
+  text-align: center;
+
+  background: var(--highlight-color);
+
+  color: white;
+
+}
+
+/* Contact form */
+
+.contact-form {
+
+  max-width: 400px;
+
+  margin: 20px auto;
+
+  text-align: left;
+
+}
+
+.contact-form input,
+
+.contact-form textarea,
+
+.contact-form button {
+
+  width: 100%;
+
+  padding: 10px;
+
+  margin: 8px 0;
+
+  border-radius: 6px;
+
+  border: 1px solid #ccc;
+
+  font-size: 1rem;
+
+}
+
+.contact-form button {
+
+  background: var(--highlight-color);
+
+  color: white;
+
+  border: none;
+
+  cursor: pointer;
+
+  transition: background 0.2s;
+
+}
+
+.contact-form button:hover {
+
+  background: #0056b3;
+
+}
+
+/* Theme styles */
+
+.dark-theme {
+
+  --bg-color: #121212;
+
+  --text-color: #ffffff;
+
+  --highlight-color: #ff4081;
+
+}
+
+.colorful-theme {
+
+  --bg-color: #f5f7fa;
+
+  --text-color: #333333;
+
+  --highlight-color: #ff9800;
+
+}
+
+/* Theme circles */
+
+.themes {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  margin: 10px 0;
+
+}
+
+.theme-circle {
+
+  width: 25px;
+
+  height: 25px;
+
+  border-radius: 50%;
+
+  border: 2px solid #ccc;
+
+  cursor: pointer;
+
+}
+
+.theme-light { background: #ffffff; }
+
+.theme-dark { background: #121212; }
+
+.theme-colorful { background: #ff9800; }
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+
+  .menu-toggle {
+
+    display: block;
+
+  }
+
+  nav {
+
+    flex-direction: column;
+
+    align-items: center;
+
+    display: none; /* hidden by default */
+
+  }
+
+  nav.show {
+
+    display: flex; /* shown when toggle is clicked */
+
+  }
+
+  nav a {
+
+    width: auto;
+
+  }
+
+}
